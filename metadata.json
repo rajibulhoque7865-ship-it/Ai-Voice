@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Voice - Assam Assistant",
+  "description": "The world's most intelligent AI voice assistant specialized in Assam's history, governance, and demographics, created by Rajibul Hoque.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
